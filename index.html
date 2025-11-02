@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Listener</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/f40eab1366.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="music-player">
+        <nav>
+         <div class="circle">
+            <i class="fa-solid fa-angle-left"></i>
+         </div>
+          <div class="circle">
+            <i class="fa-solid fa-bars"></i>
+         </div>
+        </nav>
+
+        <img src="sunflower.jpeg" class="song-img">
+        <h1 id="title">Sunflower</h1>
+        <p id="artist">Alanajordan</p>
+
+<audio controls id="song">
+  <source src="sunflower-410159.mp3" type="audio/mpeg">
+</audio>
+
+<input type="range" value="0" id="progress">
+
+<div class="controls">
+    <div onclick="prevSong()"><i class="fa-solid fa-backward"></i></div>
+    <div onclick="playPause()"><i class="fa-solid fa-play" id="ctrlIcon"></i></div>
+    <div onclick="nextSong()"><i class="fa-solid fa-forward"></i></div>
+</div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
